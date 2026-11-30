@@ -1,0 +1,294 @@
+<html><body>
+<table border="1" cellspacing="0" cellpadding="4" style="border-collapse:collapse; font-family:Arial; font-size:10pt;">
+ <thead>
+  <tr>
+   <th style="text-align:left;"> Title </th>
+   <th style="text-align:left;"> Indicators </th>
+   <th style="text-align:right;"> Sample size </th>
+   <th style="text-align:left;"> Key findings </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> Lung function trajectories in children with pulmonary TB and non-TB lower respiratory tract infections. </td>
+   <td style="text-align:left;"> Incidence </td>
+   <td style="text-align:right;"> 143 </td>
+   <td style="text-align:left;"> 11 children initially assesed as having TB (44%) had abnormal spirometry: Incidence of PTBLD amongst children with TB = (11/46) 44%, OR vs healthy controls 2.36 (0.59-9.37). Of these 11, 10 (40%) had a restrictive pattern OR vs controls 10(1.13-88.917) and 1 (4%) had an obstructive pattern OR 0.18 (0.02-1.92) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Tuberculosis associates with both airflow obstruction and low lung function: BOLD results </td>
+   <td style="text-align:left;"> Prevalence </td>
+   <td style="text-align:right;"> 846 </td>
+   <td style="text-align:left;"> Association between history of TB and airflow obstruction on spirometry: OR 3.49(2.19, 5.57)
+
+Spirometric restriction: 1.47 (0.95, 2.27)
+
+Overall ORs for LMIC (obstruction/restriction): 3.11(2.30, 4.21)/3.19(1.70. 5.99)
+
+Overall ORs(obstruction/restriction):2.51(1.83, 3.42)/2.13(1.42, 3.19) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Morbidity and mortality up to 5 years post tuberculosis treatment in South Africa: A pilot study </td>
+   <td style="text-align:left;"> Prevalence
+Mortality </td>
+   <td style="text-align:right;"> 51 </td>
+   <td style="text-align:left;"> 27% of participants reported ongoing cough, 55% exertional dyspnoea, 47% wheezing, 29% reported severe chest infection within preceding year
+
+of original sample of 256, 4.9% were deceased, mortality rate 2.5 deaths (95% CI 1.5–4.1) per 100 person years, and a mortality ratio of 3.8 (95% CI 2.3–6.3) ( </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Pulmonary restriction predicts long-term pulmonary impairment in people with HIV and tuberculosis </td>
+   <td style="text-align:left;"> Incidence </td>
+   <td style="text-align:right;"> 134 </td>
+   <td style="text-align:left;"> At 6 months post diagnosis: 60% normal spirometry, 16% obstructive, 20% restriction, 4% mixed
+
+At 12 months post diagnosis: 67% normal spirometry, 16
+1% obstructive, 15% restriction, 7% mixed
+
+We found that 
+baseline spirometric diagnosis had poor agreement 
+with 12-month diagnosis (κ=0.26, p value &lt; 0.001) and 
+6-month diagnosis had only moderate agreement with 
+12-month diagnosis (κ=0.50, p value &lt; 0.001).
+
+13% of patients reported symptoms at 12 months
+
+In bivariate logistic regression analyses, having either 
+a restrictive or mixed pattern of pulmonary impairment at baseline was associated with having abnormal 
+pulmonary function at 12  months (OR for baseline 
+restriction 3.24, 95% 1.06–9.87; OR for baseline mixed 
+5.83, 95% CI 0.84–40.32) (Table  5). After adjustment 
+for age, gender, change in CD4 count from baseline to 
+week 4, and time from TB treatment to ART initiation, 
+baseline restriction and mixed pattern remained significantly associated with impaired pulmonary function at 12  months (aOR for baseline restriction 5.44, 
+95% CI 1.16–25.45; aOR for baseline mixed 9.00, 95% 
+CI 1.05–76.87) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> The Long-Term Impact of Early-Life Tuberculosis Disease on Child Health: A Prospective Birth Cohort Study </td>
+   <td style="text-align:left;"> Incidence </td>
+   <td style="text-align:right;"> 1068 </td>
+   <td style="text-align:left;"> Patients who developed TB before 6 months of age had higher risk of wheezing after 6 months of age (adjusted IRR, 2.42 [95% CI, 1.32–4.43]), with the same trend holding for PTB before 12, 24 and 36 months.
+
+Children who developed PTB between 1 and 4 years of age had lower VT (29.42 ml
+[95% CI, 215.21 to 23.64 ml]; P = 0.001)
+and time to peak tidal expiratory flow (tPTEF)
+over total expiratory time (tE) (22.02% [95%
+CI, 23.75% to 20.29%]; P = 0.049) at 5 years
+(compared with children who did not
+develop PTB).
+
+When restricting
+follow-up for TB before 1 year of age in a
+multivariable mixed-effects linear model,
+children developing PTB had lower tPTEF/tE
+(22.35% [95% CI, 24.86% to 20.17%];
+P= 0.048) over 5 years and higher exhaled
+nitric oxide (2.88 ppb [95% CI, 0.57–5.19 ppb];
+P= 0.025) at 2 years. When restricting
+follow-up for TB between 1 and 4 years of
+age, children developing TB had lower
+VT (29.32ml [95% CI, 214.89 to 23.75];
+P= 0.004) and tPTEF/tE (22.73% [95% CI,
+25.45% to 20.01%]; P= 0.049) at 5 years.
+Children who developed TB with suggestive
+chest X-rays had lower VT (29.42ml [95% CI,
+215.21 to 23.64ml]) and a higher
+respiratory rate (2.22 breaths/min [95% CI,
+0.26–4.18 breaths/min]) at 5 years compared
+with children who did not develop TB </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Post-tuberculosis health-related quality of life, lung function and exercise capacity in a cured pulmonary tuberculosis population in the Breede Valley District, South Africa </td>
+   <td style="text-align:left;"> Prevalence </td>
+   <td style="text-align:right;"> 45 </td>
+   <td style="text-align:left;"> 35.5% of participants reported breathing problems interfering with ADLs, 64.4% reported a cough and 62.2% reported wheezing.
+
+48% had abnormal spirometry, 21% obstructive, 25% restrictive pattern and 2% mixed </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Transition from Restrictive to Obstructive Lung Function Impairment During Treatment and Follow-Up of Active Tuberculosis </td>
+   <td style="text-align:left;"> Incidence </td>
+   <td style="text-align:right;"> 43 </td>
+   <td style="text-align:left;"> Between 6 and 18 months
+(ie, after treatment completion), a statistically significant
+increase in TLC (median change 5.9% pred., P&lt;0.01), RV
+(median change 19.4% of pred., P&lt;0.01) and FRC (median
+change 9.3% pred. P&lt;0.01) was observed. No significant change in DLCO between 6 and 18 months (p = 0.07)
+
+One year after completion of treatment (ie, Visit 5),
+seven patients (16.3%) had AFO, and in six (14.0%) FEV1
+/FVC was &lt;0.70. Gas trapping was found in 14 (32.6%),
+and restriction in eight (18.6%) patients. DLco was
+reduced in 33 of 42 patients (78.6%), and DLco/VA was
+reduced in 14 of 42 patients (33.3%).
+
+On CT median gas trapping scores increased between 6 and 18 months (p = 0.04), no significant changes in median emphysema or fibrosis scores.
+
+At 18 months, 14 of 19 (73.7%) patients had &gt;5% GTS
+on expiratory CT scan, seven of whom (36.8%) had a GTS
+value &gt;10%, and two (10.5%) GTS&gt;20%.
+
+Most common abnormalities at 18 months were reduced DLCO (78.6%) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Pulmonary hypertension in adults completing tuberculosis treatment </td>
+   <td style="text-align:left;"> Incidence
+Risk Factors </td>
+   <td style="text-align:right;"> 100 </td>
+   <td style="text-align:left;"> Pulmonary hypertension prevalence (possible and 
+probable) of 4% (95% CI 0.2 - 7.8)
+
+13.3% with had an FEV1/FVC ratio &lt;0.7, 29.6%
+had an FEV1
+ &lt;80% predicted.
+
+A reduced 
+FVC (&lt;80% predicted) was found in 25.5% of participants
+
+There were no associations between the 
+presence of PH or possible PH and sex, 
+age, smoking status, HIV status or systemic 
+hypertension (p&gt;0.05 for all) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> [18F]FDG PET and CT findings at therapy completion of pulmonary tuberculosis: comparison between HIV-positive and HIV-negative patients and impact on treatment response assessment </td>
+   <td style="text-align:left;"> Incidence
+Risk Factors </td>
+   <td style="text-align:right;"> 75 </td>
+   <td style="text-align:left;"> 54.7% had residual metabolic activity on PET after treatment completion, no statistically significant difference by HIV status.
+
+Patients with residual metabolic activity more likely to be older than 45 (p=0.028), as were those with CD4 &gt; 200 (p = 0.002) and VL LDL (p = 0.009) 
+
+78.7% had bilateral lung changes on CT post treatment completion. </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Persistent chronic respiratory symptoms despite TB cure is poorly correlated with lung function </td>
+   <td style="text-align:left;"> Prevalence
+Mortality
+Risk Factors </td>
+   <td style="text-align:right;"> 145 </td>
+   <td style="text-align:left;"> 57% reported minimal
+dyspnoea (mMRC 0), but 25% described significant
+breathlessness symptoms (mMRC 3 or 4)
+
+38% of participants had obstruction on spirometry, 58% had low FVC
+
+FVC (% predicted): BMI, alcohol consumption and
+chronic bronchitis symptoms were statistically significantly associated in univariable and multivariable analysis
+
+6MWD: age, BMI, highest level of education, HIV status, age at first TB, FEV1 (in L) and FVC (in L)
+were statistically significant in the univariable
+analysis, with age, BMI, highest level of education significant in multivariable analysis
+
+Spirometric obstruction was statistically significantly influenced only by BMI in both analyses
+
+9% of initially screened population had demised, mean time since TB treatment completion for demised population not reported, nor were any other characteristics
+
+Only 13% had a formal iagnosis of CLD at study enrolment </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Chronic Respiratory Disease Prevalence, Burden, and Treatment in Cape Town: A Cross-Sectional Study </td>
+   <td style="text-align:left;"> Prevalence </td>
+   <td style="text-align:right;"> 101 </td>
+   <td style="text-align:left;"> PTLD defined as History of tuberculosis ± CT findings in keeping with previous tuberculosis (fibrocavitary change, upper lobe
+fibrosis, cavitation)
+
+11% admission dx of PTLD, COPD and asthma commonest admission dx, COPD and PTLD most common following study investigations
+
+39.6% discharged with PTLD or PTLD and COPD </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Impaired lung function in adolescents with pulmonary tuberculosis during treatment and following treatment completion </td>
+   <td style="text-align:left;"> Incidence </td>
+   <td style="text-align:right;"> 100 </td>
+   <td style="text-align:left;"> Following treatment completion, 65% of adolescents had abnormal lung function, 14% obstructive pattern, 19% restrictive disease, 19% mixed, 8% had airtrapping and 27% had abnormal diffusion.
+
+OR (95% CI) vs controls:
+abnormal lung function 1.3 (0.5–3.3), obstructive pattern 2.2 (0.5–9.8), restrictive dx 1.1 (0.4–3.3), abnormal diffusion 2.3 (0.4–13.2)
+
+p-values for difference in prevalence vs controls:
+airtrapping 0.052, mixed disease on spirometry 0.003 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Respiratory presentations to acute services at a tertiary hospital in South Africa </td>
+   <td style="text-align:left;"> Prevalence </td>
+   <td style="text-align:right;"> 1053 </td>
+   <td style="text-align:left;"> 8.4% of patients were diagnosed with PTLD. Patients with PTLD were significantly younger than those with COPD 
+(p&lt;0.001)
+
+The main underlying cause of 
+haemoptysis was PTLD (37.9 %)
+
+CRDs, 
+together accounting for almost 70% of CRD 
+admissions.
+
+PTLD accounted for 31.8 readmissions per 100 patients, making up 10.2% of readmissions, behind COPD 17.2% and asthma 11.5% </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Immune, metabolic, anatomical, and functional features of people after successful tuberculosis treatment: an exploratory analysis </td>
+   <td style="text-align:left;"> Prevalence
+Risk Factors </td>
+   <td style="text-align:right;"> 48 </td>
+   <td style="text-align:left;"> 45.8% had abnormal spirometry, 12.5% with an obstructive pattern, 18.7% with possible restriction, and 14.6% with a mixed pattern, 55% had a diffusion abnormality. Abnormalities on plethysmography or DLCO were detected in 
+ten of the 38.5% of participants with spirometry in the normal range
+
+All patients had pulmonary post TB sequelae on CT
+
+Smoking, number of TB episodes not correlated with lung function test results/imaging. Abnormal spirometry showed significant differences (vs normal) in BMI </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Prior tuberculosis, radiographic lung abnormalities and prevalent diabetes in rural South Africa </td>
+   <td style="text-align:left;"> Prevalence </td>
+   <td style="text-align:right;"> 3276 </td>
+   <td style="text-align:left;"> 71.8% of participants with prior TB ha radiological (CXR) evidence of pulmonary abnormalities. Participants with pulmonary 
+abnormalities were significantly older than those without radiographic abnormalities (54.0 years (SD 17.5) 
+versus 42.5 years (SD 14.1), p&lt;0.001) Additionally, the 
+proportion of women was lower among those with pulmonary abnormalities compared to those without (63.0% 
+versus 69.8%, p&lt;0.001). Smoking and alcohol consumption rates were similar between the two groups (smoking 
+13.0% versus 11.4%; alcohol consumption 15.9% versus 
+17.5%). HIV serostatus differed significantly between the 
+two groups, Among participants with pulmonary abnormalities, 43.6% were living with HIV, compared to 77.0% 
+in the group without radiographic abnormalities. There 
+were no significant differences in HIV disease control or 
+time elapsed since TB diagnosis between the two groups. 
+The prevalence of diabetes was higher in the group with 
+TB pulmonary abnormalities (11.4%) compared to those 
+without radiographic abnormalities (9.5%), however this 
+was not statistically significant. BMI. 59.7% of participants with the presence of pulmonary TB abnormalities had never completed a TB treatment course. </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> The prevalence of pulmonary hypertension after successful tuberculosis treatment in a community sample of adult patients </td>
+   <td style="text-align:left;"> Prevalence
+Risk Factors </td>
+   <td style="text-align:right;"> 100 </td>
+   <td style="text-align:left;"> "9% (95% CI: 4.4%–16.7%) prevalence of probable pulmonary hypertention (PH) with a urther 7% having possible PH
+
+22% had normal spirometry, 14% had an obstructive pattern, 33% had possible restriction and 31% had obstruction with reduced FVC.
+
+25% of participants had no symptoms (cough, sputum, wheeze, dyspnoea)
+
+PH risk was most strongly associated with multiple episodes of TB unadjusted OR 2.13 (CI: 1.17–3.88; p = 0.013) and smoking unadjusted OR 3.67 (95% CI: 0.77–17.46). Cigarette smoking and time since most recent TB diagnosis showed trends to significant association with PH." </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Chronic lung disease and a history of tuberculosis (post-tuberculosis lung disease): Clinical features and in-hospital outcomes in a resource-limited setting with a high HIV burden </td>
+   <td style="text-align:left;"> Prevalence
+Mortality
+Other </td>
+   <td style="text-align:right;"> 242 </td>
+   <td style="text-align:left;"> "A large proportion 71.5% of CLD patients had previous TB, only 4% of CLD-TB patients had normal chest radiographs, Haemophilus Influenzae was the most frequently cultured (29.1%) organism on sputum, there was a high proportion of ECG abnormalities
+
+In hospital mortality 17.3% (vs 10.1% in cLD without previous TB, p = 0.165)" </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> What causes symptoms suggestive of tuberculosis in HIV-positive people with negative initial investigations? </td>
+   <td style="text-align:left;"> Prevalence </td>
+   <td style="text-align:right;"> 103 </td>
+   <td style="text-align:left;"> Diagnoses at median follow up of 100 days (IQR 89-144) of PTLD in 9% of participants overall.
+
+Stratified by presenting symptom PTLD made up 18% of participants presenting with cough </td>
+  </tr>
+</tbody>
+</table>
+</body></html>

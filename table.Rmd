@@ -1,0 +1,9 @@
+---
+output:
+  word_document:
+    reference_docx: default
+---
+
+```{r, echo=FALSE}
+knitr::kable(tab, format = 'pipe')
+```
