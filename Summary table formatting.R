@@ -23,7 +23,22 @@ summary_table <- summary_table %>%
       str_split_fixed(";|,| and ", n = 2) %>%   # split at first separator
       .[, 1] %>%
       str_trim(),
-    title_author = paste0(title, " (", first_author, " et al.)")
+    title_author = if_else(str_detect(authors, ";|,| and "),
+                           paste0(title, " (", first_author, " et al.)"),
+                           paste0(title, " (", first_author, ")"))
   )
 
+library(dplyr); library(stringr)
+
+summary_table <- summary_table %>%
+  mutate(Indicators = Indicators %>%
+           str_replace_all("(\\\\r)?\\\\n", ", ") %>%   # literal text "\r\n"
+           str_replace_all("\r?\n", ", ") %>%            # real line breaks
+           str_squish())
+
 summary_table %>% select(authors, first_author, title_author) %>% head(10)
+
+summary_table %>%
+  mutate(Number = row_number()) %>%
+  select(Number, `Title (author)` = title_author, year, Province, Indicators) %>%
+  write_clip()
